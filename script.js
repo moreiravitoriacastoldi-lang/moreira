@@ -318,7 +318,8 @@ function pedirDoce(nomeDoce, descricaoDoce) {
 ======================================== */
 
 function fazerPedido() {
-  const numero = "555496707615";
+    const numero = "555499912535";
+
 
   const mensagem =
     "Olá! Gostaria de fazer uma encomenda na Doces Gourmet Castoldi. 🍰";
