@@ -268,7 +268,7 @@ function pedirDoce(nomeDoce, descricaoDoce) {
 
   // Encomenda pelo WhatsApp
   botaoWhats.addEventListener("click", function () {
-    const numero = "555496707615";
+    const numero = "555499912535";
 
     const mensagem =
       `Olá! Gostaria de encomendar o doce ${nomeDoce}.\n\n` +
