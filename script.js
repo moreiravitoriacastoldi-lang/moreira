@@ -1,14 +1,11 @@
 /* ========================================
    MENU DO CELULAR
 ======================================== */
-
 function abrirMenu() {
   const nav = document.querySelector("nav");
-
   if (!nav) return;
 
   const menuAberto = nav.style.display === "flex";
-
   if (menuAberto) {
     nav.style.display = "none";
     return;
@@ -33,7 +30,6 @@ document.querySelectorAll("nav a").forEach(function (link) {
   link.addEventListener("click", function () {
     if (window.innerWidth <= 900) {
       const nav = document.querySelector("nav");
-
       if (nav) {
         nav.style.display = "none";
       }
@@ -44,55 +40,41 @@ document.querySelectorAll("nav a").forEach(function (link) {
 /* ========================================
    DADOS DOS DOCES
 ======================================== */
-
 const docesCastoldi = {
   "Doces gourmet": {
-    descricao:
-      "Doces artesanais com sabores variados. Consulte os sabores e recheios disponíveis.",
+    descricao: "Doces artesanais com sabores variados. Consulte os sabores e recheios disponíveis.",
     emoji: "🍬",
   },
-
   "Morango especial": {
-    descricao:
-      "Uma combinação deliciosa de morango e chocolate, preparada com muito carinho.",
+    descricao: "Uma combinação deliciosa de morango e chocolate, preparada com muito carinho.",
     emoji: "🍓",
   },
-
   Branquinho: {
     descricao: "Doce cremoso à base de leite condensado e leite em pó.",
     emoji: "🥛",
   },
-
   "Chocolate branco": {
     descricao: "Doce suave e cremoso preparado com chocolate branco.",
     emoji: "🤍",
   },
-
   "Morango com chocolate": {
     descricao: "Morango fresquinho combinado com chocolate.",
     emoji: "🍓",
   },
-
   "Bolo especial": {
-    descricao:
-      "Bolos para momentos especiais. Consulte os sabores, recheios e tamanhos disponíveis.",
+    descricao: "Bolos para momentos especiais. Consulte os sabores, recheios e tamanhos disponíveis.",
     emoji: "🎂",
   },
-
   "Bolos especiais": {
-    descricao:
-      "Bolos para momentos especiais. Consulte os sabores, recheios e tamanhos disponíveis.",
+    descricao: "Bolos para momentos especiais. Consulte os sabores, recheios e tamanhos disponíveis.",
     emoji: "🎂",
   },
-
   Brigadeiro: {
     descricao: "Brigadeiro tradicional de chocolate, preparado artesanalmente.",
     emoji: "🍫",
   },
-
   "Especial Castoldi": {
-    descricao:
-      "Uma das nossas delícias especiais. Consulte os ingredientes e recheios disponíveis.",
+    descricao: "Uma das nossas delícias especiais. Consulte os ingredientes e recheios disponíveis.",
     emoji: "🍓",
   },
 };
@@ -100,11 +82,9 @@ const docesCastoldi = {
 /* ========================================
    ALERT PERSONALIZADO DOS DOCES
 ======================================== */
-
 function pedirDoce(nomeDoce, descricaoDoce) {
   // Evita abrir vários alerts ao mesmo tempo
   const modalExistente = document.getElementById("modalDoce");
-
   if (modalExistente) {
     modalExistente.remove();
   }
@@ -114,13 +94,11 @@ function pedirDoce(nomeDoce, descricaoDoce) {
     descricao: "Consulte os ingredientes e recheios disponíveis.",
     emoji: "🍓",
   };
-
   const descricaoFinal = descricaoDoce || dadosDoce.descricao;
 
   // Fundo escurecido
   const fundoModal = document.createElement("div");
   fundoModal.id = "modalDoce";
-
   Object.assign(fundoModal.style, {
     position: "fixed",
     inset: "0",
@@ -140,7 +118,6 @@ function pedirDoce(nomeDoce, descricaoDoce) {
 
   // Cartão branco
   const cartaoModal = document.createElement("div");
-
   Object.assign(cartaoModal.style, {
     backgroundColor: "#ffffff",
     padding: "30px",
@@ -159,7 +136,6 @@ function pedirDoce(nomeDoce, descricaoDoce) {
   // Ícone do doce
   const icone = document.createElement("div");
   icone.textContent = dadosDoce.emoji;
-
   Object.assign(icone.style, {
     fontSize: "45px",
     marginBottom: "10px",
@@ -168,7 +144,6 @@ function pedirDoce(nomeDoce, descricaoDoce) {
   // Título
   const titulo = document.createElement("h2");
   titulo.textContent = "Uma escolha deliciosa!";
-
   Object.assign(titulo.style, {
     color: "#ff4d6d",
     margin: "0 0 15px",
@@ -183,19 +158,15 @@ function pedirDoce(nomeDoce, descricaoDoce) {
     font-size: 1.1rem;
     margin-bottom: 15px;
   `;
-
   paragrafoNome.append(document.createTextNode("Você escolheu: "));
-
   const nomeRosa = document.createElement("strong");
   nomeRosa.id = "nomeDoceRosa";
   nomeRosa.textContent = nomeDoce;
   nomeRosa.style.color = "#ff4d6d";
-
   paragrafoNome.appendChild(nomeRosa);
 
   // Quadro dos ingredientes
   const quadroIngredientes = document.createElement("div");
-
   Object.assign(quadroIngredientes.style, {
     backgroundColor: "#fff1f3",
     borderRadius: "12px",
@@ -211,7 +182,6 @@ function pedirDoce(nomeDoce, descricaoDoce) {
   const descricao = document.createElement("p");
   descricao.id = "descricaoDoce";
   descricao.textContent = descricaoFinal;
-
   Object.assign(descricao.style, {
     color: "#542d32",
     lineHeight: "1.6",
@@ -223,10 +193,7 @@ function pedirDoce(nomeDoce, descricaoDoce) {
 
   // Mensagem carinhosa
   const carinho = document.createElement("p");
-
-  carinho.textContent =
-    "Preparamos cada detalhe artesanalmente e com muito amor para deixar o seu momento ainda mais doce! ❤️";
-
+  carinho.textContent = "Preparamos cada detalhe artesanalmente e com muito amor para deixar o seu momento ainda mais doce! ❤️";
   Object.assign(carinho.style, {
     color: "#542d32",
     lineHeight: "1.6",
@@ -239,7 +206,6 @@ function pedirDoce(nomeDoce, descricaoDoce) {
   botaoWhats.id = "btnEnviarWhats";
   botaoWhats.type = "button";
   botaoWhats.textContent = "Encomendar pelo WhatsApp 💬";
-
   Object.assign(botaoWhats.style, {
     backgroundColor: "#ff4d6d",
     color: "#ffffff",
@@ -260,26 +226,20 @@ function pedirDoce(nomeDoce, descricaoDoce) {
     paragrafoNome,
     quadroIngredientes,
     carinho,
-    botaoWhats,
+    botaoWhats
   );
-
   fundoModal.appendChild(cartaoModal);
   document.body.appendChild(fundoModal);
 
   // Encomenda pelo WhatsApp
   botaoWhats.addEventListener("click", function () {
     const numero = "555499912535";
-
     const mensagem =
       `Olá! Gostaria de encomendar o doce ${nomeDoce}.\n\n` +
       `Descrição: ${descricaoFinal}\n\n` +
       "Poderia me informar o preço e a disponibilidade? 😍🍓";
-
-    const link =
-      "https://wa.me/" + numero + "?text=" + encodeURIComponent(mensagem);
-
+    const link = "https://wa.me/" + numero + "?text=" + encodeURIComponent(mensagem);
     window.open(link, "_blank");
-
     fundoModal.remove();
   });
 
@@ -297,7 +257,6 @@ function pedirDoce(nomeDoce, descricaoDoce) {
       document.removeEventListener("keydown", fecharComEsc);
     }
   }
-
   document.addEventListener("keydown", fecharComEsc);
 
   // Remove o evento de ESC se o modal for fechado por outro meio
@@ -307,7 +266,6 @@ function pedirDoce(nomeDoce, descricaoDoce) {
       observador.disconnect();
     }
   });
-
   observador.observe(document.body, {
     childList: true,
   });
@@ -316,16 +274,9 @@ function pedirDoce(nomeDoce, descricaoDoce) {
 /* ========================================
    BOTÃO GERAL DE ENCOMENDA
 ======================================== */
-
 function fazerPedido() {
-    const numero = "555499912535";
-
-
-  const mensagem =
-    "Olá! Gostaria de fazer uma encomenda na Doces Gourmet Castoldi. 🍰";
-
-  const link =
-    "https://wa.me/" + numero + "?text=" + encodeURIComponent(mensagem);
-
+  const numero = "555499912535";
+  const mensagem = "Olá! Gostaria de fazer uma encomenda na Doces Gourmet Castoldi. 🍰";
+  const link = "https://wa.me/" + numero + "?text=" + encodeURIComponent(mensagem);
   window.open(link, "_blank");
 }
