@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Vídeos | Doces Gourmet Castoldi</title>
+
+    <link rel="stylesheet" href="./pagina.css" />
+  </head>
+
+  <body>
+    <!-- MÚSICA -->
+    <audio id="musica-fundo" loop preload="auto">
+      <source src="./musica/fundoMusical.mp3" type="audio/mpeg" />
+    </audio>
+
+    <button id="botao-musica" type="button" hidden>🎵 Ligar música</button>
+
+    <!-- CABEÇALHO -->
+    <header>
+      <div class="logo">🍓 Doces Gourmet <span>Castoldi</span></div>
+
+      <a href="../index.html" class="voltar"> ← Voltar para o início </a>
+    </header>
+
+    <!-- CONTEÚDO -->
+    <main>
+      <section class="pagina-videos">
+        <div class="titulo">
+          <p>UM POUCO DO NOSSO TRABALHO</p>
+          <h1>Nossos vídeos</h1>
+          <span>Confira alguns dos nossos doces e momentos especiais.</span>
+        </div>
+
+        <!-- VÍDEOS -->
+        <div class="videos-container">
+          <div class="video video-um">
+            <video controls muted>
+              <source src="./videos/um.mp4" type="video/mp4" />
+            </video>
+          </div>
+
+          <div class="video video-dois">
+            <video controls muted>
+              <source src="./videos/dois.mp4" type="video/mp4" />
+            </video>
+          </div>
+
+          <div class="video video-tres">
+            <video controls muted>
+              <source src="./videos/tres.mp4" type="video/mp4" />
+            </video>
+          </div>
+
+          <div class="video video-quatro">
+            <video controls muted>
+              <source src="./videos/cinco.mp4" type="video/mp4" />
+            </video>
+          </div>
+
+          <div class="video-principal">
+            <video controls muted>
+              <source src="./videos/quatro.mp4" type="video/mp4" />
+            </video>
+          </div>
+        </div>
+
+        <!-- BOTÃO VOLTAR -->
+        <div class="area-botao">
+          <a href="../index.html" class="botao">
+            Voltar para a página inicial
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+      <h2>🍓 Doces Gourmet Castoldi</h2>
+
+      <p>Doces artesanais feitos com carinho.</p>
+
+      <a
+        href="https://www.instagram.com/VivianeCastoldi"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        © 2026 Doces Gourmet Castoldi
+      </a>
+    </footer>
+
+    <!-- CONTROLE DA MÚSICA -->
+    <script>
+      const musica = document.getElementById("musica-fundo");
+      const botaoMusica = document.getElementById("botao-musica");
+
+      musica.volume = 0.2;
+
+      async function iniciarMusica() {
+        try {
+          await musica.play();
+          botaoMusica.hidden = true;
+        } catch (erro) {
+          botaoMusica.hidden = false;
+          botaoMusica.textContent = "🎵 Ligar música";
+        }
+      }
+
+      botaoMusica.addEventListener("click", async () => {
+        if (musica.paused) {
+          try {
+            await musica.play();
+            botaoMusica.textContent = "🔇 Desligar música";
+          } catch (erro) {
+            botaoMusica.textContent = "🎵 Tentar novamente";
+          }
+        } else {
+          musica.pause();
+          botaoMusica.textContent = "🎵 Ligar música";
+        }
+      });
+
+      musica.addEventListener("pause", () => {
+        botaoMusica.hidden = false;
+        botaoMusica.textContent = "🎵 Ligar música";
+      });
+
+      musica.addEventListener("play", () => {
+        botaoMusica.hidden = true;
+      });
+
+      iniciarMusica();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,572 @@
+/* =========================
+   CONFIGURAÇÕES GERAIS
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #fff9f7;
+  color: #542d32;
+  overflow-x: hidden;
+}
+
+video {
+  display: block;
+}
+
+/* =========================
+   CABEÇALHO
+========================= */
+
+header {
+  width: 100%;
+  min-height: 80px;
+  padding: 12px 7%;
+  background: #fff;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  box-shadow: 0 3px 20px #8f304515;
+}
+
+.logo {
+  font-size: 21px;
+  font-weight: bold;
+  color: #8f3045;
+}
+
+.logo span {
+  color: #d8899b;
+}
+
+.voltar {
+  display: inline-block;
+  padding: 12px 20px;
+  background: #f5dce2;
+  color: #8f3045;
+  text-decoration: none;
+  border-radius: 20px;
+  font-weight: bold;
+  white-space: nowrap;
+  transition: 0.3s;
+}
+
+.voltar:hover {
+  background: #d8899b;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+/* =========================
+   CONTEÚDO PRINCIPAL
+========================= */
+
+.pagina-videos {
+  min-height: 800px;
+  padding: 70px 20px 90px;
+
+  background:
+    radial-gradient(circle at 10% 20%, #fce3e8 0, transparent 25%),
+    radial-gradient(circle at 90% 80%, #f7dce3 0, transparent 25%), #fff9f7;
+}
+
+/* =========================
+   TÍTULO
+========================= */
+
+.titulo {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.titulo p {
+  color: #c6536d;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.titulo h1 {
+  font-size: 48px;
+  line-height: 1.2;
+  color: #542d32;
+  margin-bottom: 12px;
+}
+
+.titulo span {
+  display: inline-block;
+  color: #806166;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+/* =========================
+   ÁREA DOS VÍDEOS
+========================= */
+
+.videos-container {
+  width: 100%;
+  max-width: 850px;
+  height: 700px;
+  margin: 0 auto;
+  position: relative;
+}
+
+/* =========================
+   VÍDEOS MENORES
+========================= */
+
+.video {
+  width: 190px;
+  height: 140px;
+
+  position: absolute;
+  overflow: hidden;
+
+  border-radius: 25px;
+  background: #000;
+  border: 6px solid #fff;
+
+  box-shadow:
+    0 10px 30px #8f304525,
+    0 0 0 1px #f2cbd4;
+
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s;
+}
+
+.video video,
+.video-principal video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Evita que os controles do vídeo
+   ultrapassem os limites do elemento. */
+
+.video video,
+.video-principal video {
+  border-radius: inherit;
+}
+
+/* Efeito ao passar o mouse */
+
+.video:hover {
+  transform: scale(1.05);
+
+  box-shadow:
+    0 15px 35px #8f304545,
+    0 0 0 2px #d8899b;
+
+  z-index: 10;
+}
+
+/* =========================
+   POSIÇÃO DOS QUATRO VÍDEOS
+========================= */
+
+/* Vídeo 1 - em cima */
+
+.video-um {
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.video-um:hover {
+  transform: translateX(-50%) scale(1.05);
+}
+
+/* Vídeo 2 - esquerda */
+
+.video-dois {
+  top: 220px;
+  left: 20px;
+}
+
+/* Vídeo 3 - direita */
+
+.video-tres {
+  top: 220px;
+  right: 20px;
+}
+
+/* Vídeo 4 - embaixo */
+
+.video-quatro {
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.video-quatro:hover {
+  transform: translateX(-50%) scale(1.05);
+}
+
+/* =========================
+   VÍDEO PRINCIPAL
+========================= */
+
+.video-principal {
+  width: 380px;
+  height: 380px;
+
+  position: absolute;
+  top: 160px;
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  border-radius: 50%;
+  overflow: hidden;
+
+  background: #000;
+  border: 8px solid #fff;
+
+  box-shadow:
+    0 20px 45px #8f304545,
+    0 0 0 3px #f2cbd4;
+
+  z-index: 5;
+  transition: transform 0.3s;
+}
+
+.video-principal:hover {
+  transform: translateX(-50%) scale(1.02);
+}
+
+/* =========================
+   ÁREA DO BOTÃO VOLTAR
+========================= */
+
+.area-botao {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.botao {
+  display: inline-block;
+  padding: 16px 30px;
+
+  background: #c6536d;
+  color: #fff;
+
+  text-decoration: none;
+  border-radius: 30px;
+
+  font-size: 16px;
+  font-weight: bold;
+
+  box-shadow: 0 8px 20px #c6536d30;
+  transition: 0.3s;
+}
+
+.botao:hover {
+  background: #a93f58;
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px #c6536d40;
+}
+
+/* =========================
+   BOTÃO DA MÚSICA
+========================= */
+
+#botao-musica {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 2000;
+
+  padding: 12px 20px;
+
+  background: #c6536d;
+  color: #fff;
+
+  border: 2px solid #fff;
+  border-radius: 30px;
+
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: bold;
+
+  cursor: pointer;
+
+  box-shadow: 0 5px 20px #542d3230;
+
+  transition:
+    background 0.3s,
+    transform 0.3s,
+    box-shadow 0.3s;
+}
+
+#botao-musica:hover {
+  background: #a93f58;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px #542d3240;
+}
+
+#botao-musica:focus-visible {
+  outline: 3px solid #8f3045;
+  outline-offset: 4px;
+}
+
+#botao-musica[hidden] {
+  display: none;
+}
+
+/* =========================
+   RODAPÉ
+========================= */
+
+footer {
+  margin-top: 0;
+  padding: 50px 20px;
+
+  text-align: center;
+
+  background: #542d32;
+  color: #fff;
+}
+
+footer h2 {
+  margin-bottom: 12px;
+  color: #fff;
+}
+
+footer p {
+  color: #f5dce2;
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+footer a {
+  color: #f5dce2;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+footer a:hover {
+  color: #d8899b;
+}
+
+/* =========================
+   TABLETS
+========================= */
+
+@media (max-width: 900px) {
+  .pagina-videos {
+    padding: 60px 25px 80px;
+  }
+
+  .titulo h1 {
+    font-size: 40px;
+  }
+
+  .videos-container {
+    max-width: 700px;
+    height: auto;
+
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+
+    position: static;
+  }
+
+  .video,
+  .video-principal {
+    position: relative;
+    top: auto;
+    right: auto;
+    bottom: auto;
+    left: auto;
+
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+
+    transform: none;
+    border-radius: 22px;
+  }
+
+  .video:hover,
+  .video-um:hover,
+  .video-quatro:hover,
+  .video-principal:hover {
+    transform: none;
+  }
+
+  .video-principal {
+    grid-column: 1 / -1;
+    aspect-ratio: 16 / 9;
+    border-radius: 25px;
+    order: -1;
+  }
+
+  .video video,
+  .video-principal video {
+    border-radius: inherit;
+  }
+
+  .area-botao {
+    margin-top: 35px;
+  }
+}
+
+/* =========================
+   CELULARES
+========================= */
+
+@media (max-width: 600px) {
+  header {
+    min-height: 70px;
+    padding: 12px 5%;
+    gap: 10px;
+  }
+
+  .logo {
+    font-size: 16px;
+    line-height: 1.4;
+  }
+
+  .voltar {
+    padding: 9px 12px;
+    font-size: 12px;
+  }
+
+  .pagina-videos {
+    padding: 45px 18px 60px;
+  }
+
+  .titulo {
+    margin-bottom: 30px;
+  }
+
+  .titulo p {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+  }
+
+  .titulo h1 {
+    font-size: 34px;
+  }
+
+  .titulo span {
+    font-size: 15px;
+  }
+
+  .videos-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .video,
+  .video-principal {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 10;
+    border-radius: 22px;
+  }
+
+  .video-principal {
+    order: -1;
+    aspect-ratio: 4 / 3;
+    border-radius: 25px;
+  }
+
+  .video:hover,
+  .video-principal:hover {
+    transform: none;
+  }
+
+  .area-botao {
+    margin-top: 30px;
+  }
+
+  .botao {
+    padding: 14px 22px;
+    font-size: 14px;
+  }
+
+  #botao-musica {
+    right: 12px;
+    bottom: 12px;
+    padding: 11px 16px;
+    font-size: 13px;
+  }
+
+  footer {
+    padding: 40px 20px;
+  }
+
+  footer h2 {
+    font-size: 20px;
+  }
+
+  footer p {
+    font-size: 14px;
+  }
+}
+
+/* =========================
+   CELULARES MUITO PEQUENOS
+========================= */
+
+@media (max-width: 360px) {
+  header {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 12px 5%;
+  }
+
+  .voltar {
+    align-self: flex-start;
+  }
+
+  .titulo h1 {
+    font-size: 29px;
+  }
+
+  .pagina-videos {
+    padding-right: 14px;
+    padding-left: 14px;
+  }
+}
+
+/* =========================
+   ACESSIBILIDADE
+========================= */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
+}
