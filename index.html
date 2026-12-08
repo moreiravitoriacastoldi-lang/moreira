@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Doces Gourmet Castoldi</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./styled.css" />
+  </head>
+
+  <body>
+    <!-- CABEÇALHO -->
+    <header>
+      <div class="logo">🍓 Doces Gourmet <span>Castoldi</span></div>
+
+      <nav>
+        <a href="#inicio">Início</a>
+        <a href="#doces">Nossos doces</a>
+        <a href="#sobre">Sobre nós</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <button class="menu" onclick="abrirMenu()">☰</button>
+    </header>
+
+    <main>
+      <!-- INÍCIO -->
+      <section id="inicio" class="inicio">
+        <div class="texto-inicio">
+          <p class="pequeno">FEITO COM CARINHO ❤️</p>
+
+          <h1>
+            Doces que deixam
+            <span>momentos mais doces.</span>
+          </h1>
+
+          <p>
+            Delícias artesanais preparadas com muito carinho para deixar sua
+            comemoração ainda mais especial.
+          </p>
+
+          <a href="#doces" class="botao">Conheça nossos doces</a>
+
+          <a href="./pagina/pagina.html" class="botao">Ver nossos vídeos</a>
+        </div>
+
+        <div class="imagem-inicio">
+          <img
+            src="./Img/WhatsApp Unknown 2026-10-02 at 14.07.50/mama.png"
+            alt="Doce gourmet"
+          />
+        </div>
+      </section>
+
+      <!-- DOCES -->
+      <section id="doces" class="doces">
+        <div class="titulo">
+          <p>DELÍCIAS ARTESANAIS</p>
+          <h2>Nossos doces</h2>
+          <span>Escolha suas delícias favoritas</span>
+        </div>
+
+        <div class="cards">
+          <div class="card">
+            <img
+              src="./Img/WhatsApp Unknown 2026-10-02 at 14.07.50/um.png"
+              alt="Doces gourmet"
+            />
+            <div>
+              <h3>Doces gourmet</h3>
+              <p>Deliciosos doces preparados artesanalmente.</p>
+              <button
+                onclick="
+                  pedirDoce(
+                    'Doces gourmet',
+                    'Doces artesanais com sabores variados. Consulte os sabores e recheios disponíveis.',
+                  )
+                "
+              >
+                Pedir
+              </button>
+            </div>
+          </div>
+
+          <div class="card">
+            <img
+              src="./Img/WhatsApp Unknown 2026-10-02 at 14.07.50/dois.png"
+              alt="Morango especial"
+            />
+            <div>
+              <h3>Morango especial</h3>
+              <p>Uma combinação deliciosa de chocolate e morango.</p>
+              <button
+                onclick="
+                  pedirDoce(
+                    'Morango especial',
+                    'Morango combinado com chocolate, preparado com muito carinho.',
+                  )
+                "
+              >
+                Pedir
+              </button>
+            </div>
+          </div>
+
+          <div class="card">
+            <img
+              src="./Img/WhatsApp Unknown 2026-10-02 at 14.07.50/tres.png"
+              alt="Branquinho"
+            />
+            <div>
+              <h3>Branquinho</h3>
+              <p>Delicado, cremoso e preparado com muito carinho.</p>
+              <button
+                onclick="
+                  pedirDoce(
+                    'Branquinho',
+                    'Doce cremoso à base de leite condensado e leite em pó.',
+                  )
+                "
+              >
+                Pedir
+              </button>
+            </div>
+          </div>
+
+          <div class="card">
+            <img
+              src="./Img/WhatsApp Unknown 2026-10-02 at 14.07.50/vinte.png"
+              alt="Chocolate branco"
+            />
+            <div>
+              <h3>Chocolate branco</h3>
+              <p>Um doce suave para quem ama chocolate branco.</p>
+              <button
+                onclick="
+                  pedirDoce(
+                    'Chocolate branco',
+                    'Doce preparado com chocolate branco, suave e cremoso.',
+                  )
+                "
+              >
+                Pedir
+              </button>
+            </div>
+          </div>
+
+          <div class="card">
+            <img
+              src="./Img/WhatsApp Unknown 2026-10-02 at 14.07.50/quatro.png"
+              alt="Morango com chocolate"
+            />
+            <div>
+              <h3>Morango com chocolate</h3>
+              <p>Uma combinação clássica e irresistível.</p>
+              <button
+                onclick="
+                  pedirDoce(
+                    'Morango com chocolate',
+                    'Morango fresquinho envolvido em chocolate.',
+                  )
+                "
+              >
+                Pedir
+              </button>
+            </div>
+          </div>
+
+          <div class="card">
+            <img
+              src="./Img/WhatsApp Unknown 2026-10-02 at 14.07.50/seis.png"
+              alt="Bolos especiais"
+            />
+            <div>
+              <h3>Bolos especiais</h3>
+              <p>Bolos preparados para momentos especiais.</p>
+              <button
+                onclick="
+                  pedirDoce(
+                    'Bolos especiais',
+                    'Bolos para momentos especiais. Consulte os sabores, recheios e tamanhos disponíveis.',
+                  )
+                "
+              >
+                Pedir
+              </button>
+            </div>
+          </div>
+
+          <div class="card">
+            <img
+              src="./Img/WhatsApp Unknown 2026-10-02 at 14.07.50/sete.png"
+              alt="Brigadeiro"
+            />
+            <div>
+              <h3>Brigadeiro</h3>
+              <p>O clássico brigadeiro feito artesanalmente.</p>
+              <button
+                onclick="
+                  pedirDoce(
+                    'Brigadeiro',
+                    'Brigadeiro tradicional de chocolate, preparado artesanalmente.',
+                  )
+                "
+              >
+                Pedir
+              </button>
+            </div>
+          </div>
+
+          <div class="card">
+            <img
+              src="./Img/WhatsApp Unknown 2026-10-02 at 14.07.50/oito.png"
+              alt="Especial Castoldi"
+            />
+            <div>
+              <h3>Especial Castoldi</h3>
+              <p>Uma das nossas delícias especiais.</p>
+              <button
+                onclick="
+                  pedirDoce(
+                    'Especial Castoldi',
+                    'Uma delícia especial. Consulte os ingredientes e recheios disponíveis.',
+                  )
+                "
+              >
+                Pedir
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SOBRE -->
+      <section id="sobre" class="sobre">
+        <div class="imagem-sobre">
+          <img
+            src="./Img/WhatsApp Unknown 2026-10-02 at 14.07.50/nove.png"
+            alt="Doces Castoldi"
+          />
+        </div>
+
+        <div class="texto-sobre">
+          <p>QUEM SOMOS</p>
+          <h2>Feito à mão, feito com carinho.</h2>
+
+          <p>
+            Na Doces Gourmet Castoldi, cada doce é preparado artesanalmente,
+            pensando nos pequenos detalhes que fazem toda diferença.
+          </p>
+
+          <p>
+            Nosso objetivo é levar sabor, carinho e alegria para seus momentos
+            especiais.
+          </p>
+        </div>
+      </section>
+
+      <!-- GALERIA -->
+      <section class="galeria">
+        <div class="titulo">
+          <p>UM POUCO DO NOSSO TRABALHO</p>
+          <h2>Nossas delícias</h2>
+        </div>
+
+        <div class="fotos">
+          <img
+            src="./Img/WhatsApp Unknown 2026-10-02 at 14.07.50/dez.png"
+            alt="Doce artesanal"
+          />
+          <img
+            src="./Img/WhatsApp Unknown 2026-10-02 at 14.07.50/onze.png"
+            alt="Doce artesanal"
+          />
+          <img
+            src="./Img/WhatsApp Unknown 2026-10-02 at 14.07.50/doze.png"
+            alt="Doce artesanal"
+          />
+          <img
+            src="./Img/WhatsApp Unknown 2026-10-02 at 14.07.50/vinte.png"
+            alt="Doce artesanal"
+          />
+          <img
+            src="./Img/WhatsApp Unknown 2026-10-02 at 14.07.50/quatorze.png"
+            alt="Doce artesanal"
+          />
+          <img
+            src="./Img/WhatsApp Unknown 2026-10-02 at 14.07.50/quinze.png"
+            alt="Doce artesanal"
+          />
+          <img
+            src="./Img/WhatsApp Unknown 2026-10-02 at 14.07.50/dezesseis.png"
+            alt="Doce artesanal"
+          />
+          <img
+            src="./Img/WhatsApp Unknown 2026-10-02 at 14.07.50/dezessete.png"
+            alt="Doce artesanal"
+          />
+          <img
+            src="./Img/WhatsApp Unknown 2026-10-02 at 14.07.50/dezoito.png"
+            alt="Doce artesanal"
+          />
+        </div>
+      </section>
+
+      <!-- CONTATO -->
+      <section id="contato" class="contato">
+        <div>
+          <p>FAÇA SUA ENCOMENDA</p>
+
+          <h2>Vamos deixar seu momento ainda mais doce?</h2>
+
+          <span>Entre em contato conosco e faça sua encomenda.</span>
+
+          <br /><br />
+
+          <button onclick="fazerPedido()" class="botao">
+            Fazer uma encomenda
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+      <h2>🍓 Doces Gourmet Castoldi</h2>
+      <p>Doces artesanais feitos com carinho.</p>
+
+      <a
+        href="https://www.instagram.com/VivianeCastoldi"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        © 2026 Doces Gourmet Castoldi
+      </a>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="./script.js"></script>
+  </body>
+</html>
